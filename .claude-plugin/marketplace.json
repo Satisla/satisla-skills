@@ -1,0 +1,24 @@
+{
+  "name": "satisla-skills",
+  "owner": {
+    "name": "Satisla",
+    "url": "https://satisla.com"
+  },
+  "metadata": {
+    "description": "Official AI coding agent skills, MCP config, and live storefront GEO/SEO auditor for Satisla e-commerce stores.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "satisla",
+      "source": "./",
+      "description": "Satisla Public REST API integration, storefront theme engineering, Google AI Overviews (GEO) optimization, and automated store preflight auditing.",
+      "version": "2.0.0",
+      "skills": [
+        "./skills/satisla-api-integration",
+        "./skills/satisla-storefront-theme",
+        "./skills/satisla-ecommerce-geo"
+      ]
+    }
+  ]
+}

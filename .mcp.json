@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "satisla-store": {
+      "command": "npx",
+      "args": ["-y", "@satisla/mcp"],
+      "env": {
+        "SATISLA_STORE_URL": "${SATISLA_STORE_URL:-https://terabanyo.com}"
+      }
+    }
+  }
+}
